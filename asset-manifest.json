@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/robofriends/static/css/main.2aa7c04e.css",
+    "main.js": "/robofriends/static/js/main.707b0897.js",
+    "static/js/453.4c347746.chunk.js": "/robofriends/static/js/453.4c347746.chunk.js",
+    "static/media/SEGA.woff": "/robofriends/static/media/SEGA.47b4bfa94ef243af4a5b.woff",
+    "index.html": "/robofriends/index.html",
+    "main.2aa7c04e.css.map": "/robofriends/static/css/main.2aa7c04e.css.map",
+    "main.707b0897.js.map": "/robofriends/static/js/main.707b0897.js.map",
+    "453.4c347746.chunk.js.map": "/robofriends/static/js/453.4c347746.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2aa7c04e.css",
+    "static/js/main.707b0897.js"
+  ]
+}
